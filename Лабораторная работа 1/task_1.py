@@ -5,5 +5,4 @@ index_None = numbers.index(None)
 new_numbers = numbers[:index_None] + numbers[ index_None + 1:]
 None_number = (sum(new_numbers)/len(numbers))
 numbers[index_None] = None_number
-print("Измененный список:", numbers)
-
+print("Измененный список:", numbers) 
